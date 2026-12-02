@@ -20,7 +20,7 @@ TEST(GuesserTest, smoke_test)
   Guesser object("Secret");
   ASSERT_EQ( 1+1, 2 );
 }
-
+//more example commits
 //=========================================
 // truncation boundary tests
 //========================================= 
